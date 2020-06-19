@@ -1,4 +1,10 @@
+# Pounder
+
 A 2-channel [Pound Drever Hall](https://en.wikipedia.org/wiki/Pound–Drever–Hall_technique) (PDH) lock generator.
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Pounder/releases](https://github.com/sinara-hw/Pounder/releases).
+
+## Overview
 
 This is a daughter card that stacks on top of [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki). 
 
